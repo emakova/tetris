@@ -1,0 +1,11 @@
+#root canvas{
+  display: block;
+  margin: 0 auto;
+  
+}
+#root{padding: 3rem;
+text-align: center;}
+body{
+  margin: 0;
+  background: #000;
+}
